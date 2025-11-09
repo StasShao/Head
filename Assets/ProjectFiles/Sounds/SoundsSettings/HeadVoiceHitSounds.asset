@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b41cf5884b0409d89f91736e44d7336, type: 3}
+  m_Name: HeadVoiceHitSounds
+  m_EditorClassIdentifier: 
+  audioClips:
+  - {fileID: 8300000, guid: f396667c855420944b61204ef48c4163, type: 3}
+  - {fileID: 8300000, guid: a627755326defcf4cb2e68bc392a1186, type: 3}
+  - {fileID: 8300000, guid: 445d7dac3f5b3fe4e9a89776c4a3f5c5, type: 3}
+  - {fileID: 8300000, guid: 7bd9ffa990d846b4099c8611049b3562, type: 3}
+  - {fileID: 8300000, guid: fd8d8afbf75ca034f87004faf76f786b, type: 3}
+  - {fileID: 8300000, guid: e53787fcfbab21147b88e34dade532a9, type: 3}
+  - {fileID: 8300000, guid: 0e316dbfbfe1fde43990fa32baa0b219, type: 3}
+  - {fileID: 8300000, guid: dcabf897df7107347bd89e3c5364cca6, type: 3}
+  - {fileID: 8300000, guid: da2cfad76cf17ea4db138f642402ee36, type: 3}
+  - {fileID: 8300000, guid: d64180c99cbfdab4fb9e6c80e6be36e2, type: 3}

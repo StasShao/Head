@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b41cf5884b0409d89f91736e44d7336, type: 3}
+  m_Name: HitSounds
+  m_EditorClassIdentifier: 
+  audioClips:
+  - {fileID: 8300000, guid: 62f2c055e6a1a494bbca58a9cb32db5e, type: 3}
+  - {fileID: 8300000, guid: 7d650262a101cfb41b991ce54cc71518, type: 3}
+  - {fileID: 8300000, guid: 3b6c6e5aa893cdd4d91f1808acfdc27a, type: 3}
+  - {fileID: 8300000, guid: 828a8daf1ff36334f8e33b05ef808059, type: 3}
+  - {fileID: 8300000, guid: f8f95430d8e8a584c8077c799507ecf8, type: 3}
+  - {fileID: 8300000, guid: f8e17782005d9fa4fba98bd6243e4905, type: 3}
+  - {fileID: 8300000, guid: f3a825fef476c23459c65f5d13c4f21b, type: 3}
